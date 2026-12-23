@@ -72,9 +72,17 @@ yarn test:js             # Jest e2e tests in src/test/e2e/, requires: aztec star
   - Check that no Markdown file mixes hard-wrapped and one-line-per-block prose
   - Update this changelog
 
-## 0.5.0 — unreleased
+## Unreleased
 
-`version()` returns `0.5.0` in all five contracts. Nothing so far changes contract behaviour: this release is the security review of 0.4.0, the tests it asked for, and the one documentation correction it found. 
+### Changed
+
+- `keys.init` is now gitignored, so a personal file of local keys cannot be committed by accident. The project does not read it: credentials still come from `.env`.
+
+## 0.5.0 — 2026-10-05
+
+Commit: `1e7d444f46b7cf29d510e016a76f47d1bf11e0c2`
+
+`version()` returns `0.5.0` in all five contracts. Nothing in it changes contract behaviour: this release is the security review of 0.4.0, the tests it asked for, and the one documentation correction it found. 
 
 ### Changed
 
