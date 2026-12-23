@@ -3,6 +3,8 @@
 .idea/*
 .DS_Store
 .env
+# Personal notes of local keys; not read by the project, which takes its credentials from .env
+keys.init
 
 node_modules
 target/
